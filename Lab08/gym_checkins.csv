@@ -1,0 +1,113 @@
+Date,Day,Week,Weekday,Checkins,HighTemp,Weather,Event
+2026-08-24,1,1,Mon,784,83F,Cloudy,
+2026-08-25,2,1,Tue,805,88F,Rain,
+2026-08-26,3,1,Wed,682,78F,Cloudy,
+2026-08-27,4,1,Thu,706,79F,Rain,
+2026-08-28,5,1,Fri,586,88F,Rain,
+2026-08-29,6,1,Sat,327,76F,Sunny,
+2026-08-30,7,1,Sun,452,86F,Cloudy,
+2026-08-31,8,2,Mon,705,79F,Cloudy,
+2026-09-01,9,2,Tue,671,91F,Cloudy,
+2026-09-02,10,2,Wed,681,76F,Sunny,
+2026-09-03,11,2,Thu,614,93F,Sunny,
+2026-09-04,12,2,Fri,540,75F,Rain,
+2026-09-05,13,2,Sat,322,86F,Cloudy,
+2026-09-06,14,2,Sun,400,72F,Cloudy,
+2026-09-07,15,3,Mon,0,78F,Sunny,Closed: Labor Day
+2026-09-08,16,3,Tue,708,72F,Rain,
+2026-09-09,17,3,Wed,613,79F,Sunny,
+2026-09-10,18,3,Thu,scanner down,79F,Sunny,
+2026-09-11,19,3,Fri,461,72F,Sunny,
+2026-09-12,20,3,Sat,288,72F,Sunny,
+2026-09-13,21,3,Sun,437,73F,Rain,
+2026-09-14,22,4,Mon,619,74F,Sunny,
+2026-09-15,23,4,Tue,644,79F,Sunny,
+2026-09-16,24,4,Wed,681,76F,Rain,
+2026-09-17,25,4,Thu,555,78F,Sunny,
+2026-09-18,26,4,Fri,465,74F,Rain,
+2026-09-19,27,4,Sat,368,71F,Rain,
+2026-09-20,28,4,Sun,347,73F,Cloudy,
+2026-09-21,29,5,Mon,632,83F,Sunny,
+2026-09-22,30,5,Tue,640,74F,Cloudy,
+2026-09-23,31,5,Wed,626,65F,Sunny,
+2026-09-24,32,5,Thu,634,77F,Cloudy,
+2026-09-25,33,5,Fri,498,73F,Rain,
+2026-09-26,34,5,Sat,347,73F,Rain,
+2026-09-27,35,5,Sun,396,75F,Cloudy,
+2026-09-28,36,6,Mon,569,75F,Sunny,
+2026-09-29,37,6,Tue,622,70F,Sunny,
+2026-09-30,38,6,Wed,594,69F,Sunny,
+2026-10-01,39,6,Thu,506,66F,Cloudy,
+2026-10-02,40,6,Fri,378,67F,Sunny,
+2026-10-03,41,6,Sat,346,71F,Sunny,
+2026-10-04,42,6,Sun,357,70F,Sunny,
+2026-10-05,43,7,Mon,593,66F,Rain,Midterms
+2026-10-06,44,7,Tue,470,61F,Cloudy,Midterms
+2026-10-07,45,7,Wed,496,69F,Sunny,Midterms
+2026-10-08,46,7,Thu,477,67F,Sunny,Midterms
+2026-10-09,47,7,Fri,416,70F,Rain,Midterms
+2026-10-10,48,7,Sat,269,62F,Rain,Midterms
+2026-10-11,49,7,Sun,298,60F,Cloudy,Midterms
+2026-10-12,50,8,Mon,244,63F,Sunny,Fall break
+2026-10-13,51,8,Tue,224,68F,Cloudy,Fall break
+2026-10-14,52,8,Wed,scanner down,70F,Rain,
+2026-10-15,53,8,Thu,524,78F,Sunny,
+2026-10-16,54,8,Fri,402,57F,Cloudy,
+2026-10-17,55,8,Sat,324,59F,Sunny,
+2026-10-18,56,8,Sun,399,64F,Rain,
+2026-10-19,57,9,Mon,652,63F,Cloudy,
+2026-10-20,58,9,Tue,576,58F,Cloudy,
+2026-10-21,59,9,Wed,581,60F,Cloudy,
+2026-10-22,60,9,Thu,472,59F,Cloudy,
+2026-10-23,61,9,Fri,445,63F,Rain,
+2026-10-24,62,9,Sat,385,61F,Rain,
+2026-10-25,63,9,Sun,313,65F,Sunny,
+2026-10-26,64,10,Mon,642,63F,Rain,
+2026-10-27,65,10,Tue,544,61F,Sunny,
+2026-10-28,66,10,Wed,667,59F,Rain,
+2026-10-29,67,10,Thu,472,56F,Cloudy,
+2026-10-30,68,10,Fri,384,58F,Cloudy,
+2026-10-31,69,10,Sat,290,55F,Rain,
+2026-11-01,70,10,Sun,scanner down,56F,Cloudy,
+2026-11-02,71,11,Mon,607,46F,Sunny,
+2026-11-03,72,11,Tue,613,52F,Rain,
+2026-11-04,73,11,Wed,516,62F,Cloudy,
+2026-11-05,74,11,Thu,457,50F,Sunny,
+2026-11-06,75,11,Fri,435,61F,Rain,
+2026-11-07,76,11,Sat,276,62F,Sunny,
+2026-11-08,77,11,Sun,336,63F,Cloudy,
+2026-11-09,78,12,Mon,619,55F,Cloudy,
+2026-11-10,79,12,Tue,542,47F,Cloudy,
+2026-11-11,80,12,Wed,565,56F,Rain,
+2026-11-12,81,12,Thu,461,62F,Sunny,
+2026-11-13,82,12,Fri,397,57F,Cloudy,
+2026-11-14,83,12,Sat,257,65F,Sunny,
+2026-11-15,84,12,Sun,336,59F,Cloudy,
+2026-11-16,85,13,Mon,540,50F,Cloudy,
+2026-11-17,86,13,Tue,505,51F,Sunny,
+2026-11-18,87,13,Wed,614,45F,Rain,
+2026-11-19,88,13,Thu,scanner down,57F,Sunny,
+2026-11-20,89,13,Fri,355,54F,Cloudy,
+2026-11-21,90,13,Sat,247,53F,Sunny,
+2026-11-22,91,13,Sun,298,57F,Cloudy,
+2026-11-23,92,14,Mon,564,59F,Sunny,
+2026-11-24,93,14,Tue,548,52F,Sunny,
+2026-11-25,94,14,Wed,202,52F,Sunny,Thanksgiving break
+2026-11-26,95,14,Thu,0,48F,Sunny,Closed: Thanksgiving
+2026-11-27,96,14,Fri,0,52F,Rain,Closed: Thanksgiving
+2026-11-28,97,14,Sat,118,49F,Cloudy,Thanksgiving break
+2026-11-29,98,14,Sun,143,43F,Cloudy,Thanksgiving break
+2026-11-30,99,15,Mon,483,54F,Sunny,Last week of classes
+2026-12-01,100,15,Tue,493,36F,Cloudy,Last week of classes
+2026-12-02,101,15,Wed,513,46F,Sunny,Last week of classes
+2026-12-03,102,15,Thu,417,43F,Sunny,Last week of classes
+2026-12-04,103,15,Fri,330,48F,Cloudy,Last week of classes
+2026-12-05,104,15,Sat,230,50F,Sunny,Last week of classes
+2026-12-06,105,15,Sun,277,49F,Sunny,Last week of classes
+2026-12-07,106,16,Mon,352,48F,Rain,Finals
+2026-12-08,107,16,Tue,296,50F,Sunny,Finals
+2026-12-09,108,16,Wed,314,51F,Rain,Finals
+2026-12-10,109,16,Thu,290,44F,Cloudy,Finals
+2026-12-11,110,16,Fri,201,38F,Sunny,Finals
+2026-12-12,111,16,Sat,214,34F,Snow,Finals
+2026-12-13,112,16,Sun,266,36F,Snow,Finals
