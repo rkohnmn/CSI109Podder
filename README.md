@@ -74,11 +74,11 @@ Comprehensive coursework, laboratory assignments, computational practice problem
 | **08** | 10/19 – 10/23 | Modular Programming: Functions & Modules | Completed |
 | **09** | 10/26 – 10/30 | File I/O & Tabular Data (CSV Handling) | Completed |
 | **10** | 11/02 – 11/06 | Error Handling & Exceptions (`try`/`except`) | Completed |
-| **11** | 11/09 – 11/13 | Comprehensive Review & **Exam 2** | In Progress |
-| **12** | 11/16 – 11/20 | Tabular Data Analysis with `pandas` | Upcoming |
-| **13** | 11/23 – 11/27 | Exploratory Visualization with `matplotlib` | Upcoming |
-| **14** | 11/30 – 12/04 | External Data Gathering: Web APIs & Web Scraping | Upcoming |
-| **15** | 12/07 – 12/11 | Natural Language & Text Analysis; Capstone Project Development | Upcoming |
+| **11** | 11/09 – 11/13 | Comprehensive Review & **Exam 2** | Completed |
+| **12** | 11/16 – 11/20 | Tabular Data Analysis with `pandas` | Completed |
+| **13** | 11/23 – 11/27 | Exploratory Visualization with `matplotlib` | Completed |
+| **14** | 11/30 – 12/04 | External Data Gathering: Web APIs & Web Scraping | Completed |
+| **15** | 12/07 – 12/11 | Natural Language & Text Analysis; Capstone Project Development | In Progress |
 | **16** | 12/14 – 12/18 | Capstone Final Project Presentations & Delivery | Upcoming |
 
 ---
