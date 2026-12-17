@@ -163,7 +163,6 @@ CSI109Podder/
 ├── Project 1/                     # Mini Project 1: The Hawaiian Pronouncer
 ├── Project 2/                     # Mini Project 2: UFO Sightings Analysis
 ├── Final Project/                 # Capstone: Global Life Expectancy Convergence (2000–2024)
-├── Exam/                          # Exam Solutions
 ├── ExamPrep/                      # Exam Preparation Problem Sets (15 problems)
 ├── MockExam1/                     # Mock Exam 1 Solutions
 ├── LeetCode Week1/                # LeetCode Week 1 Practice Problems
