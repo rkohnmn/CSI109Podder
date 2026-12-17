@@ -78,8 +78,8 @@ Comprehensive coursework, laboratory assignments, computational practice problem
 | **12** | 11/16 – 11/20 | Tabular Data Analysis with `pandas` | Completed |
 | **13** | 11/23 – 11/27 | Exploratory Visualization with `matplotlib` | Completed |
 | **14** | 11/30 – 12/04 | External Data Gathering: Web APIs & Web Scraping | Completed |
-| **15** | 12/07 – 12/11 | Natural Language & Text Analysis; Capstone Project Development | In Progress |
-| **16** | 12/14 – 12/18 | Capstone Final Project Presentations & Delivery | Upcoming |
+| **15** | 12/07 – 12/11 | Natural Language & Text Analysis; Capstone Project Development | Completed |
+| **16** | 12/14 – 12/18 | Capstone Final Project Presentations & Delivery | Completed |
 
 ---
 
@@ -152,6 +152,21 @@ CSI109Podder/
 │   ├── rotate_list.py             # Cyclic array rotation via slice operations
 │   ├── sum_max_min.py             # Descriptive aggregate metrics (sum, min, max)
 │   └── symmetric_matrix.py        # 2D matrix tensor symmetry verification (M = Mᵀ)
+├── Practice5/                     # Practice Set 5: Dictionaries & Associative Data
+├── Practice 6/                    # Practice Set 6: File I/O & CSV Processing
+├── Lab00/                         # Lab 00: Self-Quantification
+├── Lab04/                         # Lab 04: Lists, Grids & Step/Temp Analysis
+├── Lab05/                         # Lab 05: Dictionaries, Quiz & Word Counter
+├── Lab06/                         # Lab 06: Modular Functions & Statistics Tools
+├── Lab07/                         # Lab 07: CSV Wrangling & Neighborhood Summary
+├── Lab08/                         # Lab 08: Data Visualization with matplotlib
+├── Project 1/                     # Mini Project 1: The Hawaiian Pronouncer
+├── Project 2/                     # Mini Project 2: UFO Sightings Analysis
+├── Final Project/                 # Capstone: Global Life Expectancy Convergence (2000–2024)
+├── Exam/                          # Exam Solutions
+├── ExamPrep/                      # Exam Preparation Problem Sets (15 problems)
+├── MockExam1/                     # Mock Exam 1 Solutions
+├── LeetCode Week1/                # LeetCode Week 1 Practice Problems
 ├── docs/screenshots/              # High-resolution portfolio showcase assets (1200x675 PNG)
 │   └── README.md                  # Screenshot catalog and technical specifications
 └── scripts/                       # Developer automation utilities
