@@ -209,6 +209,21 @@ Trial division primality testing with early exit optimization, iterative Fibonac
 
 ![Computational Number Theory and Streaming Sensor Statistics](docs/screenshots/06-computational-math.png)
 
+### 7. Hawaiian Phonetic Pronouncer (`Project 1`)
+Character-by-character lookahead parser converting Hawaiian words into phonetic pronunciation guides with vowel-pair rules, `w`-consonant glides, and alphabet validation.
+
+![Hawaiian Phonetic Pronouncer](docs/screenshots/07-hawaiian-pronouncer.png)
+
+### 8. US UFO Sightings Per-Capita Analysis (`Project 2`)
+Joins 80,332 UFO sighting records with US state population data to compute per-100k sighting rates, eliminating population-size bias and exporting `summary.csv`.
+
+![US UFO Sightings Per-Capita Analysis](docs/screenshots/08-ufo-sightings-analysis.png)
+
+### 9. Global Life Expectancy Convergence (`Final Project`)
+Capstone analysis of World Bank / UN data (2000–2024) demonstrating global $\sigma$-convergence, regional gains, and log(GNI/capita) correlation ($r = 0.82$).
+
+![Global Life Expectancy Convergence](docs/screenshots/09-final-project-convergence.png)
+
 ---
 
 ## Technical Environment

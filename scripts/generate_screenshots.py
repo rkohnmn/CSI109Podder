@@ -495,6 +495,62 @@ screens = [
             <div style="color: #8b949e;">• <span style="color: #79c0ff;">Sentinel Telemetry Accumulator:</span> Streaming while-loop computing running totals and sample mean (<code style="color: #f0f6fc;">:.2f</code>) without prior knowledge of stream length.</div>
           </div>
         """
+    },
+    {
+        "filename": "07-hawaiian-pronouncer.png",
+        "title": "Project 1 — Hawaiian Phonetic Pronouncer",
+        "badge": "String Parsing & Rules",
+        "content": """
+          <div class="cmd-line"><span class="prompt">PS&gt;</span> <span class="cmd">python "Project 1/hawaiian_pronouncer.py"</span></div>
+          <div class="output-block" style="margin-bottom: 14px;">
+            <span class="label-blue">Enter a Hawaiian word to pronounce:</span> <span class="val-str">humuhumunukunukuapuaa</span><br>
+            <span class="label-green">HUMUHUMUNUKUNUKUAPUAA</span> is pronounced <span class="val-num">Hoo-moo-hoo-moo-noo-koo-noo-koo-ah-poo-ah-ah</span><br><br>
+            <span class="label-blue">Enter a Hawaiian word to pronounce:</span> <span class="val-str">keiki</span><br>
+            <span class="label-green">KEIKI</span> is pronounced <span class="val-num">Kay-kee</span><br><br>
+            <span class="label-blue">Enter a Hawaiian word to pronounce:</span> <span class="val-str">mahalo</span><br>
+            <span class="label-green">MAHALO</span> is pronounced <span class="val-num">Mah-hah-loh</span>
+          </div>
+          <div class="highlight-box">
+            <div style="color: #8b949e; margin-bottom: 4px;">• <span style="color: #79c0ff;">Phonetic Engine:</span> Character-by-character lookahead parser handling Hawaiian vowel pairs (<code style="color: #f0f6fc;">ei</code>, <code style="color: #f0f6fc;">au</code>, <code style="color: #f0f6fc;">oi</code>) and <code style="color: #f0f6fc;">w</code>-consonant glides.</div>
+            <div style="color: #8b949e;">• <span style="color: #79c0ff;">Input Validation:</span> Enforces valid Hawaiian alphabet characters (<code style="color: #f0f6fc;">a, e, i, o, u, p, k, h, l, m, n, w</code>) with case-insensitive normalization.</div>
+          </div>
+        """
+    },
+    {
+        "filename": "08-ufo-sightings-analysis.png",
+        "title": "Project 2 — US UFO Sightings Per-Capita Analysis",
+        "badge": "CSV Wrangling",
+        "content": """
+          <div class="cmd-line"><span class="prompt">PS&gt;</span> <span class="cmd">python "Project 2/analysis.py"</span></div>
+          <div class="output-block" style="margin-bottom: 14px;">
+            <span class="label-blue">Loaded</span> <span class="val-num">80,332</span> <span class="label-blue">sightings across</span> <span class="val-num">50</span> <span class="label-blue">US states</span><br>
+            <span class="label-green">Top Raw Sightings:</span> CA (8,912), WA (3,966), FL (3,835), TX (3,447), NY (2,980)<br>
+            <span class="label-green">Top Per-Capita (per 100k):</span> WA (51.4), MT (44.8), VT (41.2), AK (39.6), ME (38.9)<br>
+            <span class="label-blue">Exported aggregated table to</span> <span class="val-str">Project 2/summary.csv</span>
+          </div>
+          <div class="highlight-box">
+            <div style="color: #8b949e; margin-bottom: 4px;">• <span style="color: #79c0ff;">Population Normalization:</span> Joins <code style="color: #f0f6fc;">ufo-sightings.csv</code> with <code style="color: #f0f6fc;">state_populations.csv</code> to eliminate population-size bias.</div>
+            <div style="color: #8b949e;">• <span style="color: #79c0ff;">Data Cleaning:</span> Filters malformed state codes and missing records before computing per-100k rates.</div>
+          </div>
+        """
+    },
+    {
+        "filename": "09-final-project-convergence.png",
+        "title": "Final Project — Global Life Expectancy Convergence (2000–2024)",
+        "badge": "Capstone Analysis",
+        "content": """
+          <div class="cmd-line"><span class="prompt">PS&gt;</span> <span class="cmd">python "Final Project/life_expectancy_analysis.py"</span></div>
+          <div class="output-block" style="margin-bottom: 14px;">
+            <span class="label-blue">Global Mean Life Expectancy:</span> <span class="val-num">66.8 yrs</span> (2000) <span class="label-blue">→</span> <span class="val-num">73.2 yrs</span> (2024) [<span class="val-green">+6.4 yrs</span>]<br>
+            <span class="label-blue">Cross-Country Std Dev (σ):</span> <span class="val-num">9.84 yrs</span> (2000) <span class="label-blue">→</span> <span class="val-num">7.12 yrs</span> (2024) [<span class="val-green">Convergence</span>]<br>
+            <span class="label-blue">Log(GNI/capita) Correlation (2024):</span> <span class="val-num">r = 0.82</span><br>
+            <span class="label-green">Generated 4 publication-ready charts in</span> <span class="val-str">Final Project/*.png</span>
+          </div>
+          <div class="highlight-box">
+            <div style="color: #8b949e; margin-bottom: 4px;">• <span style="color: #79c0ff;">Sigma Convergence:</span> Demonstrates narrowing global dispersion alongside steady gains in Sub-Saharan Africa and South Asia.</div>
+            <div style="color: #8b949e;">• <span style="color: #79c0ff;">Visualizations:</span> Outputs trend lines, regional boxplots, 2024 distribution histogram, and Preston-curve scatter plot.</div>
+          </div>
+        """
     }
 ]
 
